@@ -6,4 +6,4 @@
 
 使用 Node.js 22，依次运行 `npm ci`、`npm run check` 和 `npm run build`，即可打开 `dist/index.html`。推送到 main 后由 Netlify 自动构建。
 
-[Netlify 工作台](https://foldlight-postcard-atelier.netlify.app/) · [GPT Sites 工作台](https://foldlight-postcard-atelier-p6w3.azurechinchilla16.chatgpt.site/)
+[Hogi 交互教学试玩](https://hoe-00000000-0000-0000-0000-000000000000.ugc.oiioiiai.cn/app-templates/2edb2220-9948-4601-aef9-9b9b9ae41cd8/e116a0a8ecf608e54a5acc0d2e662f9935e05bd0202606b7aef8198c643d1e4f/index.html) · [Netlify 工作台](https://foldlight-postcard-atelier.netlify.app/) · [GPT Sites 工作台](https://foldlight-postcard-atelier-p6w3.azurechinchilla16.chatgpt.site/)
