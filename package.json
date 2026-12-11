@@ -1,0 +1,1 @@
+{"name":"foldlight-postcard-atelier","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node build.mjs","check":"tsc --noEmit"},"devDependencies":{"esbuild":"0.25.12","typescript":"5.9.3"}}
